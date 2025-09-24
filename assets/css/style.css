@@ -1,0 +1,18 @@
+body{
+	background-color:#cf446b;
+	color:#160e54;
+	font-size:58px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	/* border:2px solid red; */
+	font-family: "Caprasimo", serif;
+}
+.spread span{
+	transition: all .4s ease-in-out;
+	display:inline-block;
+	cursor:pointer;
+}
+.spread span:hover{
+	transform: translateY(-10px) rotate(-10deg) scale(1.5);
+}
